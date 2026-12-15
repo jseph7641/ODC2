@@ -1,0 +1,1 @@
+print("Je suis pas fatigué on avance dans la programmation")
